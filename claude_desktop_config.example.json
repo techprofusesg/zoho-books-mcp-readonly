@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "zoho-books": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/zoho-books-mcp-readonly/dist/index.js"
+      ],
+      "env": {
+        "ZOHO_ORG_ID": "your-organisation-id",
+        "ZOHO_REFRESH_TOKEN": "your-refresh-token",
+        "ZOHO_CLIENT_ID": "your-client-id",
+        "ZOHO_CLIENT_SECRET": "your-client-secret",
+        "ZOHO_DATA_CENTER": "in"
+      }
+    }
+  }
+}
